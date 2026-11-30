@@ -37,6 +37,8 @@ Original authors are listed above. Formalization contributors and attribution ar
 
 [中文阅读](https://papers.trureturing.org/10.5281-zenodo.23920582/malkoun-2026-mo512579-jordan-elementary/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23920582/malkoun-2026-mo512579-jordan-elementary/en/)
 
+[Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
+
 [Slides](https://papers.trureturing.org/10.5281-zenodo.23920582/malkoun-2026-mo512579-jordan-elementary/slides/) ([sources](books/malkoun-2026-mo512579-jordan-elementary/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23920582/malkoun-2026-mo512579-jordan-elementary/films/) ([sources](books/malkoun-2026-mo512579-jordan-elementary/films/))
 
 These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23920582/mathesis-materials.json).
